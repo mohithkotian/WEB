@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            table{
+                width: 100%;
+                text-align: center;
+                border-collapse: collapse;
+            }
+            th,td{
+                border: 1px solid black;
+                padding: 10px;
+            }
+            .lab{
+                background-color: yellow;
+            }
+            .elective{
+                background-color: brown;
+            }
+            th{
+                background-color: lightgray;
+            }
+            tr:nth-child(even){
+                background-color: orange;
+            }
+            tr:nth-child(odd){
+                background-color: rgba(223, 45, 45, 0.763);
+            }
+        </style>
+    </head>
+    <body>
+        <table>
+        <thead>
+            <tr>
+                <th rowspan="2">Day</th>
+                <th colspan="6">Subject/Time</th>
+            </tr>
+            <tr>
+      
+                <th>9:00 - 10:00</th>
+                <th>10:00 - 11:00</th>
+                <th>11:00 - 12:00</th>
+                <th>1:00 - 2:00</th>
+                <th>2:00 - 3:00</th>
+            <tr>
+        </thead>
+        <tbody>
+            <tr> 
+                <td>Monday</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+                <td>Computer Science</td>
+                <td  class="lab" colspan="2">Lab</td>
+            </tr>
+            <tr> 
+                <td>Tuesday</td>
+                <td>Mathematics</td>
+                <td>Physics</td>
+                <td  class="elective" colspan="2">Elective</td>
+                <td>Social</td>
+            </tr>
+            <tr> 
+                <td>Wednesday</td>
+               <td  class="lab" colspan="2">Lab</td>
+                <td>Computer Science</td>
+                <td>Chemistry</td>
+                <td>Social</td>
+            </tr>
+            <tr> 
+                <td>Thursday</td>
+                <td>Mathematics</td>
+                <td  class="elective" colspan="2">Elective</td>
+                <td>Chemistry</td>
+                <td>Social</td>
+            </tr>
+            <tr> 
+                <td>Saturday</td>
+                <td  class="lab" colspan="2">Lab</td>
+                <td>Computer Science</td>
+                <td>Chemistry</td>
+                <td>Social</td>
+            </tr>
+        </tbody>
+            <tfoot>
+            <tr><td colspan="6">Note: You are successfully entered the Jail !!</td></tr>
+            </tfoot>
+         </table>
+    </body>
+</html>

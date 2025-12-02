@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Simple Calcilator</title>
+        <style>
+            body{
+                margin: 0;
+                font-family: Arial, sans-serif;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+                background: linear-gradient(360deg, yellow, red);
+            }
+            .calculator{
+                background-color: #fff;
+                padding: 20px;
+                border-radius: 15px;
+                box-shadow: 0.4px 20px rgba(0,0,0,0.1);
+                width: 350px;
+                text-align: center;
+            }
+            input{
+                width: 80%;
+                padding: 10px;
+                margin: 10px 0;
+                border-radius: 5px;
+                border: 1px solid #ccc;
+            }
+            button{
+                padding: 10px;;
+                margin: 5px;
+                width: 45%;
+                cursor: pointer;
+                background-color: darkorchid;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                transition: background-color 0.3s, transform 0.2s;
+            }
+            button:hover{
+                background-color: black;
+                color: white;
+                border: 4px dotted yellow;
+            }
+            #result{
+                margin-top: 20px;
+                font-size: 20px;
+                color: #333;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="calculator">
+            <h2>Simple Calculator</h2>
+            <input type="number" id="num1" placeholder="Enter the first number"><br>
+            <input type="number" id="num2" placeholder="Enter the second number"><br>
+            
+            <button onclick="calculate('Sum')">Sum</button>
+            <button onclick="calculate('Difference')">Difference</button>
+            <button onclick="calculate('Product')">Product</button>
+            <button onclick="calculate('Quotient')">Quotient</button>
+            <button onclick="calculate('Remainder')">Remainder</button>
+            <button onclick="calculate('Power')">Power</button>
+            <button onclick="calculate('Square')">Square</button>
+            <button onclick="calculate('Square Root')">Square Root</button>
+
+            <div id="result">Result</div>
+        </div>
+        <script>
+            function calculate(operation){
+                let num1=parseFloat(document.getElementById("num1").value)
+                let num2=parseFloat(document.getElementById("num2").value)
+                let result
+                switch(operation){
+                    case "Sum":
+                        result=num1+num2
+                        break
+                    case "Remainder":
+                        result=num1%num2
+                        break
+                    case "Difference":
+                        result=num1-num2
+                        break
+                    case "Quotient":
+                        result=num2!==0?num1/num2:"cannot divide by 0"
+                        break
+                    case "Product":
+                        result=num1*num2
+                        break
+                    case "Power":
+                        result=Math.pow(num1,num2)
+                        break
+                    case "Square":
+                        result=Math.pow(num1,2)
+                        break
+                    case "Square Root":
+                        result=Math.sqrt(num1);
+                        break
+                    default:
+                        result="Invalid operation"
+                }
+                document.getElementById("result").innerText = "Result: " + result;
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Newspaper layout</title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-color: #f4f4f4;
+                color: #333;
+            }
+            header{
+                background-color: #4caf50;
+                color: white;
+                padding: 20px;
+                text-align: center;
+            }
+            nav{
+                background-color: #333;
+                color: white;
+                text-align: center;
+                padding: 10px;
+            }
+            nav a{
+                color: white;
+                padding: 0 15px;
+                text-decoration: none;
+            }
+            section{
+                background-color: #fff;
+                padding: 20px;
+                margin: 10px;
+            }
+            article{
+                background-color: aquamarine;
+                padding: 20px;
+                margin-bottom: 30px;
+                border-radius: 100px;
+                text-align:start;
+            }
+            aside{
+                background-color: #f4f4f4;
+                padding: 10px;
+                margin: 10px;
+                float: right;
+                width: 30%;
+            }
+            figure{
+                margin: 0;
+                padding: 10px;
+                text-align: center;
+            }
+            figure img{
+                width: 30%;
+                height: auto;
+            }
+            figure caption{
+                font-style: italic;
+                color: #555;
+            }
+            table{
+                width: 100%;
+                border-collapse: collapse;
+                margin: 20px 0;
+            }
+            table,th,td{
+                border: 1px solid #333
+            }
+            th,td{
+                padding: 10px;
+                text-align: center;
+            }
+            caption{
+                font-weight: bold;
+                text-decoration: underline;
+                padding-bottom: 20px;
+            }
+            footer{
+                background-color: #4caf50;
+                padding: 20px;
+            }
+            footer h1{
+                color: #fff;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+            <header>
+                <h1>Daily News</h1>
+                <p>Your source for the latest update</p>
+            </header>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">World</a>
+                <a href="#">Sports</a>
+                <a href="#">entertainment</a>
+            </nav>
+            <section>
+                <article>
+                    <h2>Breaking News!! Technology Advance</h2>
+                    <p>The world is evolving</p>
+                </article>
+                <article>
+                    <h2>Breaking News!! Technology Advance</h2>
+                    <p>The world is evolving</p>
+                </article>
+                <aside>
+                    <h1>Advertisment</h1>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                </aside>
+                <figure>
+                    <img src="dog.png" alt="dog">
+                    <figcaption>Image: DOG DOG DOG</figcaption>
+                </figure>
+                <table>
+                    <caption>
+                        Latest sportd Scores
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th>Team</th>
+                            <th>Score</th>
+                            <th>Opponent</th>
+                        </tr>
+                        <tr>
+                            <td>team A</td>
+                            <td>3</td>
+                            <td>team B</td>
+                        </tr>
+                        <tr>
+                            <td>team A</td>
+                            <td>3</td>
+                            <td>team B</td>
+                        </tr>
+                    </thead>
+                </table>
+                <footer>
+                    <h1>&copy; Daily update right your footstep.</h1>
+                </footer>
+            </section>
+    </body>
+</html>
